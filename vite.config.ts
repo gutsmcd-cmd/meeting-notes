@@ -9,8 +9,8 @@ export default defineConfig({
       includeAssets: ['icons/*.png'],
       manifest: {
         id: '/giji-memo/',
-        name: '議事メモ',
-        short_name: '議事メモ',
+        name: 'Meeting Notes',
+        short_name: 'Meeting Note',
         description:
           '自分で書く議事メモ。AI文字起こしではありません。無料・広告なし・ログイン不要・オフライン。Structured meeting notes you write yourself — not AI transcription. Free, no ads, no login, offline.',
         lang: 'ja',

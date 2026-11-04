@@ -88,7 +88,7 @@ function setLang(l: Lang): void {
   state.lang = l;
   t = dicts[l];
   document.documentElement.lang = l;
-  document.title = t.app;
+  document.title = 'Meeting Notes';
   queueSave();
   render();
 }
@@ -259,7 +259,7 @@ async function boot(): Promise<void> {
   catch { state = { lang: 'ja', meetings: [] }; showSaveBanner(); }
   t = dicts[state.lang];
   document.documentElement.lang = state.lang;
-  document.title = t.app;
+  document.title = 'Meeting Notes';
   render();
 }
 void boot();
