@@ -19,7 +19,7 @@ interface Meeting {
 }
 interface State { lang: Lang; meetings: Meeting[] }
 
-let state: State = { lang: 'ja', meetings: [] };
+let state: State = { lang: 'en', meetings: [] };
 let t: Dict = dicts.ja;
 let view: 'list' | 'edit' = 'list';
 let currentId: string | null = null;
@@ -63,7 +63,7 @@ function normalize(raw: unknown): State {
       });
     }
   }
-  return { lang: isLang(o.lang) ? o.lang : 'ja', meetings };
+  return { lang: isLang(o.lang) ? o.lang : 'en', meetings };
 }
 
 let saveChain: Promise<void> = Promise.resolve();
@@ -256,7 +256,7 @@ function actionRow(m: Meeting, a: ActionItem): HTMLElement {
 async function boot(): Promise<void> {
   await askPersist();
   try { state = normalize(await idbLoad(DB)); }
-  catch { state = { lang: 'ja', meetings: [] }; showSaveBanner(); }
+  catch { state = { lang: 'en', meetings: [] }; showSaveBanner(); }
   t = dicts[state.lang];
   document.documentElement.lang = state.lang;
   document.title = 'Meeting Notes';

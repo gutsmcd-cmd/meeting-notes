@@ -12,8 +12,8 @@ export default defineConfig({
         name: 'Meeting Notes',
         short_name: 'Meeting Note',
         description:
-          '自分で書く議事メモ。AI文字起こしではありません。無料・広告なし・ログイン不要・オフライン。Structured meeting notes you write yourself — not AI transcription. Free, no ads, no login, offline.',
-        lang: 'ja',
+          'Structured meeting notes you write yourself — not AI transcription. Free, no ads, no login, offline.',
+        lang: 'en',
         theme_color: '#312E81',
         background_color: '#F6F4FB',
         display: 'standalone',
