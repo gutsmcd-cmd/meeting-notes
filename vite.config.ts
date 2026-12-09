@@ -8,7 +8,7 @@ export default defineConfig({
       registerType: 'autoUpdate',
       includeAssets: ['icons/*.png'],
       manifest: {
-        id: '/giji-memo/',
+        id: '/meeting-notes/',
         name: 'Meeting Notes',
         short_name: 'Meeting Note',
         description:
